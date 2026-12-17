@@ -54,7 +54,7 @@ There's no authentication, which is fine for fictional data and nothing else.
 | Variable | Default | Purpose |
 | -------- | ------- | ------- |
 | `ANTHROPIC_API_KEY` | none | Turns on Claude. |
-| `CLAUDE_MODEL` | `claude-haiku-4-5-20251001` | Model to use. |
+| `CLAUDE_MODEL` | `claude-haiku-5-5` | Model to use. |
 | `CLAUDE_DAILY_LIMIT` | `200` | Claude-backed chats per UTC day. Counted per server instance and reset on a cold start, so also set a spending limit on the key. |
 | `MCP_ALLOWED_ORIGINS` | none | Extra comma-separated hostnames allowed to call `/api/mcp` from a browser. |
 
